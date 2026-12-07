@@ -155,7 +155,7 @@
           type: "words", autoSplit: true,
           onSplit: function (self) {
             gsap.set(el, { autoAlpha: 1 });
-            return gsap.fromTo(self.words, { opacity: 0.14 }, { opacity: 1, ease: "none", stagger: 0.1,
+            return gsap.fromTo(self.words, { opacity: 0.35 }, { opacity: 1, ease: "none", stagger: 0.1,
               scrollTrigger: { trigger: el, start: "top 80%", end: "bottom 45%", scrub: 0.6 } });
           }
         });
@@ -271,23 +271,10 @@
       sec.addEventListener("pointermove", function (e) { fx(e.clientX); fy(e.clientY); });
     });
 
-    // scramble: lettere casuali che si compongono nella parola finale
-    var GLYPHS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ#%&*+/<>";
+    // scramble (2026-12-07): niente lettere casuali, entrata pulita dal basso
     $$("[data-scramble]").forEach(function (el, n) {
-      var final = el.textContent, o = { p: 0 };
-      el.style.minHeight = el.offsetHeight + "px";
-      gsap.to(o, { p: 1, duration: 1.4, delay: n * 0.12, ease: "power2.out",
-        scrollTrigger: { trigger: el, start: "top 85%", once: true },
-        onStart: function () { el.style.opacity = 1; },
-        onUpdate: function () {
-          var out = "";
-          for (var i = 0; i < final.length; i++) {
-            var ch = final[i];
-            out += (ch === " " || i / final.length < o.p) ? ch : GLYPHS[(Math.random() * GLYPHS.length) | 0];
-          }
-          el.textContent = out;
-        }, onComplete: function () { el.textContent = final; } });
-      gsap.from(el, { x: -30, duration: 1.4, ease: "expo.out", scrollTrigger: { trigger: el, start: "top 85%", once: true } });
+      gsap.fromTo(el, { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 1.1, delay: n * 0.08, ease: "expo.out",
+        scrollTrigger: { trigger: el, start: "top 88%", once: true } });
     });
     $$(".statement__ghost").forEach(function (g) {
       gsap.fromTo(g, { yPercent: -35 }, { yPercent: -65, ease: "none", scrollTrigger: { trigger: g.parentNode, start: "top bottom", end: "bottom top", scrub: true } });

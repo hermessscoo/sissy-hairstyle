@@ -4,7 +4,7 @@
   "repo_name": "sissy-hairstyle",
   "brand": {
    "name": "Sissy HairStyle",
-   "tagline": "Fa la magia tutto quel che vuoi tu",
+   "tagline": "Taglio, colore ed extension su misura ad Arzergrande",
    "sector_en": "hair salon, hairstyling and colour studio",
    "mission": "Un salone su appuntamento ad Arzergrande dove colore, taglio ed extension vengono costruiti su misura per ogni cliente, con cura e attenzione ai dettagli. Ogni trasformazione parte dall'ascolto di ciò che desideri davvero.",
    "keywords": [
@@ -26,10 +26,11 @@
    "art_direction": "warm editorial salon light, soft window daylight, warm beige and taupe tones, fine film grain, shallow depth of field, muted botanical greens"
   },
   "seo": {
-   "description": "Sissy HairStyle ad Arzergrande: taglio, colore ed extension su misura, su appuntamento. Prenota il tuo trattamento con cura e attenzione."
+   "title": "Sissy HairStyle · Parrucchiere ad Arzergrande",
+   "description": "Sissy HairStyle ad Arzergrande: taglio, colore ed extension su misura, su appuntamento. Prenota la tua consulenza con cura e attenzione ai dettagli."
   },
   "nav_cta": {
-   "label": "Prenota",
+   "label": "Scrivici su WhatsApp",
    "href": "#contatti"
   },
   "contact": {
@@ -42,49 +43,78 @@
    {
     "role": "attenzione",
     "type": "hero_image",
-    "eyebrow": "Arzergrande",
-    "title": "La tua *trasformazione* comincia qui",
-    "subtitle": "Taglio, colore ed extension costruiti su misura per te, in un salone su appuntamento.",
+    "eyebrow": "Parrucchiere ad Arzergrande",
+    "title": "Sissy HairStyle, *capelli fatti su misura* per te",
+    "subtitle": "Taglio, colore ed extension costruiti sulla tua forma del viso e sul tuo modo di vivere i capelli.",
     "cta": {
-     "label": "Prenota un appuntamento",
+     "label": "Chiama per un appuntamento",
      "href": "#contatti"
     },
     "image": "client:2"
    },
    {
     "role": "problema",
-    "type": "text_reveal",
+    "type": "split",
     "kicker": "Il tuo desiderio",
-    "text": "Desideri capelli che ti somiglino davvero, senza compromessi e senza fretta. Hai bisogno di qualcuno che ascolti prima di tagliare, che capisca il colore giusto per il tuo viso e che ti spieghi ogni passaggio. Un momento tutto tuo, dove il risultato non è mai standard ma sempre pensato per te."
+    "title": "Vorrei capelli che mi somiglino davvero",
+    "text": "Hai bisogno di qualcuno che ascolti prima di tagliare e che capisca il colore giusto per il tuo viso.",
+    "bullets": [],
+    "image": "client:3",
+    "reverse": true
    },
    {
     "role": "soluzione",
     "type": "stacked_cards",
     "kicker": "Come lavoriamo",
-    "title": "Dall'ascolto al risultato",
+    "title": "Tre passi, senza fretta",
     "items": [
      {
       "tag": "01",
       "title": "Ascolto",
-      "text": "Parliamo di come vivi i tuoi capelli, di ciò che ami e di ciò che vorresti cambiare.",
+      "text": "Parliamo di come vivi i tuoi capelli e di cosa vorresti cambiare.",
       "image": "client:3"
      },
      {
       "tag": "02",
       "title": "Progetto",
-      "text": "Scegliamo insieme taglio, colore e lunghezza, valutando tono, struttura e abitudini.",
+      "text": "Scegliamo insieme taglio, colore e lunghezza in base a tono e struttura.",
       "image": "client:4"
      },
      {
       "tag": "03",
       "title": "Realizzazione",
-      "text": "Lavoriamo con calma e precisione, spiegandoti ogni passaggio mentre il risultato prende forma."
+      "text": "Lavoriamo con calma, spiegandoti ogni passaggio mentre il risultato prende forma.",
+      "image": "client:2"
      }
     ]
    },
    {
     "role": "extra",
-    "extra_why": "Il menu dei servizi (taglio, colore, extension) è ciò che il cliente sceglie prima di prenotare.",
+    "extra_why": "Il cliente sceglie un parrucchiere guardando i risultati.",
+    "type": "horizontal_gallery",
+    "kicker": "I nostri lavori",
+    "title": "Trasformazioni reali dal salone",
+    "items": [
+     {
+      "title": "Taglio",
+      "text": "Forme pensate per il viso e la routine di ogni giorno.",
+      "image": "client:3"
+     },
+     {
+      "title": "Colore",
+      "text": "Tonalità naturali o più decise, calibrate sulla tua pelle.",
+      "image": "client:4"
+     },
+     {
+      "title": "Extension",
+      "text": "Volume e lunghezza che sembrano naturali.",
+      "image": "client:2"
+     }
+    ]
+   },
+   {
+    "role": "servizi",
+    "extra_why": "",
     "type": "services",
     "kicker": "I servizi",
     "title": "Cosa possiamo fare per te",
@@ -111,7 +141,7 @@
     "type": "offer",
     "kicker": "Il tuo primo appuntamento",
     "title": "Una consulenza personalizzata",
-    "text": "Ogni trasformazione inizia con una consulenza su appuntamento, per capire insieme cosa funziona davvero per te.",
+    "text": "Ogni trasformazione inizia con una consulenza su appuntamento, per capire insieme cosa funziona per te.",
     "points": [
      "Analisi di struttura, tono e stato dei capelli",
      "Proposta di taglio e colore su misura",
@@ -121,7 +151,7 @@
     "price": "su preventivo",
     "note": "Il costo varia in base al servizio scelto e alla lunghezza dei capelli.",
     "cta": {
-     "label": "Richiedi la consulenza",
+     "label": "Chiama per la consulenza",
      "href": "#contatti"
     }
    },
@@ -151,16 +181,6 @@
     "number": "01"
    },
    {
-    "role": "cta",
-    "type": "cta",
-    "title": "Prenota il tuo momento",
-    "text": "Chiamaci o scrivici per fissare il tuo appuntamento e iniziare la tua trasformazione.",
-    "cta": {
-     "label": "Prenota ora",
-     "href": "#contatti"
-    }
-   },
-   {
     "role": "faq",
     "type": "faq",
     "kicker": "Domande frequenti",
@@ -179,10 +199,20 @@
       "a": "Ogni servizio è preventivato in base a lunghezza e lavoro richiesto. Ti diamo un preventivo chiaro prima di iniziare."
      },
      {
-      "q": "Come mi prenoto?",
-      "a": "Puoi chiamare o scrivere al numero indicato nel sito, o contattarci sui social."
+      "q": "Quali prodotti usate?",
+      "a": "Ti consigliamo prodotti e routine di cura a casa in base al tuo tipo di capello, dopo la consulenza."
      }
     ]
+   },
+   {
+    "role": "cta",
+    "type": "cta",
+    "title": "Prenota il tuo momento",
+    "text": "Chiamaci o scrivici su WhatsApp per fissare il tuo appuntamento.",
+    "cta": {
+     "label": "Scrivici su WhatsApp",
+     "href": "#contatti"
+    }
    }
   ],
   "experience": {
@@ -215,8 +245,13 @@
  "video": null,
  "images": {
   "34e28c23b14c": "assets/img/34e28c23b14c.webp",
+  "ae6c60a3c404": "assets/img/ae6c60a3c404.webp",
   "f21eac12325d": "assets/img/f21eac12325d.webp",
   "bf62f5ce647c": "assets/img/bf62f5ce647c.webp",
+  "97c6defb5ea3": "assets/img/97c6defb5ea3.webp",
+  "d64e382d5664": "assets/img/d64e382d5664.webp",
+  "0eada2b5b43e": "assets/img/0eada2b5b43e.webp",
+  "1e84b75042df": "assets/img/1e84b75042df.webp",
   "979db7a225dc": "assets/img/979db7a225dc.webp",
   "731d2e618be6": "assets/img/731d2e618be6.webp",
   "5659a7f774e8": "assets/img/5659a7f774e8.webp",
