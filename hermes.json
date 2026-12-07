@@ -1,0 +1,219 @@
+{
+ "version": 11,
+ "raw": {
+  "repo_name": "sissy-hairstyle",
+  "brand": {
+   "name": "Sissy HairStyle",
+   "tagline": "Fa la magia tutto quel che vuoi tu",
+   "sector_en": "hair salon and hairstyling studio",
+   "mission": "Un salone su appuntamento ad Arzergrande dove colore, tagli ed extension vengono costruiti su misura, con cura e ascolto. Ogni capello racconta chi sei, e noi lo trasformiamo in qualcosa che ti fa sentire bene.",
+   "keywords": [
+    "raffinata",
+    "accogliente",
+    "personale",
+    "creativa",
+    "curata"
+   ],
+   "palette": {
+    "bg": "#f4efe7",
+    "fg": "#2a2521",
+    "accent": "#7d6b56",
+    "muted": "#6f665b",
+    "surface": "#e9e1d4"
+   },
+   "font_display": "Cormorant Garamond",
+   "font_body": "Work Sans",
+   "art_direction": "warm natural light through linen curtains, soft beige and taupe tones, shallow depth of field, fine film grain, muted earthy palette with sand and walnut accents"
+  },
+  "seo": {
+   "description": "Sissy HairStyle ad Arzergrande: colore, tagli ed extension su appuntamento. Un salone personale dove ogni acconciatura è costruita su misura per te."
+  },
+  "nav_cta": {
+   "label": "Prenota ora",
+   "href": "#contatti"
+  },
+  "contact": {
+   "email": "",
+   "phone": "351 848 0133",
+   "address": "Via Roma 52, Arzergrande (PD), 35020",
+   "hours": "Su appuntamento"
+  },
+  "sections": [
+   {
+    "type": "hero_image",
+    "role": "attenzione",
+    "eyebrow": "Arzergrande · Su appuntamento",
+    "title": "Il tuo colore, *costruito* su misura",
+    "subtitle": "Colore, tagli ed extension in un salone personale dove ogni dettaglio è pensato per te.",
+    "cta": {
+     "label": "Prenota ora",
+     "href": "#contatti"
+    },
+    "image": "client:2"
+   },
+   {
+    "type": "text_reveal",
+    "role": "problema",
+    "kicker": "Il desiderio",
+    "text": "Vorresti un colore che ti stia davvero, una piega che duri, un taglio che ti rappresenti. Ma troppo spesso ti ritrovi con un risultato che non ti somiglia. Qui si parte dall'ascolto: prima capiamo chi sei, poi cosa vuoi, poi lo costruiamo insieme."
+   },
+   {
+    "type": "stacked_cards",
+    "role": "soluzione",
+    "kicker": "Come lavoriamo",
+    "title": "Dalla prima idea al risultato",
+    "items": [
+     {
+      "tag": "01",
+      "title": "Ascolto",
+      "text": "Parliamo di te, del tuo stile di vita e di ciò che desideri. Nessuna fretta, nessuna proposta standard.",
+      "image": "client:3"
+     },
+     {
+      "tag": "02",
+      "title": "Progetto",
+      "text": "Scegliamo insieme tono, lunghezza e tecnica: colore, taglio o extension, calibrati sul tuo viso e sulla tua routine.",
+      "image": "client:4"
+     },
+     {
+      "tag": "03",
+      "title": "Trasformazione",
+      "text": "Lavoriamo con calma e precisione, spiegandoti ogni passaggio, così il risultato ti resta anche a casa."
+     }
+    ]
+   },
+   {
+    "type": "offer",
+    "role": "offerta",
+    "kicker": "Cosa ottieni",
+    "title": "Un appuntamento tutto tuo",
+    "text": "Ogni servizio nasce da una consulenza iniziale e si svolge su appuntamento, senza sala d'attesa affollata.",
+    "points": [
+     "Consulenza personalizzata sul colore e sul taglio",
+     "Colorazione e schiariture su misura",
+     "Extension e lavorazioni speciali",
+     "Piega e rifinitura finale con consigli per la cura quotidiana"
+    ],
+    "price": "su preventivo",
+    "note": "I prezzi variano in base al servizio e alla lunghezza dei capelli: contattaci per una valutazione.",
+    "cta": {
+     "label": "Richiedi un preventivo",
+     "href": "#contatti"
+    }
+   },
+   {
+    "type": "marquee",
+    "role": "extra",
+    "extra_why": "Sintesi dei servizi principali del salone",
+    "items": [
+     "Colore",
+     "Tagli",
+     "Extension",
+     "Schiariture",
+     "Piega",
+     "Su appuntamento"
+    ]
+   },
+   {
+    "type": "split",
+    "role": "usp",
+    "kicker": "Perché qui",
+    "title": "Un salone *personale*, non una catena",
+    "text": "Lavori con una sola persona dall'inizio alla fine: nessun passaggio di mano, nessun risultato lasciato al caso. Lo spazio è raccolto e curato, pensato per farti sentire a tuo agio.",
+    "bullets": [
+     "Appuntamenti su misura, senza attese",
+     "Un solo referente dal primo colloquio al risultato",
+     "Attenzione alla salute e alla struttura del capello"
+    ],
+    "image": "client:2",
+    "reverse": true
+   },
+   {
+    "type": "stats",
+    "role": "usp",
+    "kicker": "Il servizio",
+    "title": "Costruito su misura, ogni volta",
+    "items": [
+     {
+      "value": "100",
+      "prefix": "",
+      "suffix": "%",
+      "label": "Su appuntamento"
+     },
+     {
+      "value": "1",
+      "prefix": "",
+      "suffix": "",
+      "label": "Referente dall'inizio alla fine"
+     }
+    ]
+   },
+   {
+    "type": "faq",
+    "role": "faq",
+    "kicker": "Domande frequenti",
+    "title": "Prima di prenotare",
+    "items": [
+     {
+      "q": "Devo prenotare?",
+      "a": "Sì, lavoriamo esclusivamente su appuntamento per dedicarti il tempo che merita. Puoi chiamarci o scriverci per fissare un orario."
+     },
+     {
+      "q": "Quanto costa un servizio?",
+      "a": "Il prezzo dipende dal servizio e dalla lunghezza dei capelli. Ti diamo un preventivo chiaro dopo la consulenza iniziale."
+     },
+     {
+      "q": "Fate anche le extension?",
+      "a": "Sì, consigliamo e applichiamo extension scegliendo la soluzione più adatta al tuo capello e al tuo stile."
+     },
+     {
+      "q": "Come posso prenotare?",
+      "a": "Telefona al 351 848 0133 oppure contattaci dal modulo in fondo alla pagina."
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "role": "cta",
+    "title": "Fai la magia con noi",
+    "text": "Prenota il tuo appuntamento e scopri un colore o un taglio costruito per te.",
+    "cta": {
+     "label": "Prenota ora",
+     "href": "#contatti"
+    }
+   }
+  ],
+  "experience": {
+   "mode": "classic",
+   "preset": "particles",
+   "material": "matte",
+   "model_prompt": "",
+   "intro": "letters",
+   "chapters": [],
+   "index": false
+  },
+  "todo": [
+   "Confermare il numero di telefono 351 848 0133 (fonte: profilo Facebook/Google; nei risultati compare anche un numero 06 7808373 riferito a un altro salone)",
+   "Confermare l'indirizzo Via Roma 52, Arzergrande (PD) e gli orari di apertura reali",
+   "Fornire un indirizzo email di contatto",
+   "Fornire i listini o i prezzi indicativi dei servizi se il cliente vuole mostrarli",
+   "Raccogliere recensioni reali di clienti (Google ne mostra 3) da inserire nella sezione prova",
+   "Confermare la lista esatta dei servizi offerti (colore, tagli, extension, schiariture) e se ci sono altre lavorazioni"
+  ]
+ },
+ "logo": {
+  "src": "assets/logo.png",
+  "filter": "",
+  "w": 160,
+  "h": 160
+ },
+ "favicon": null,
+ "model": null,
+ "video": null,
+ "images": {
+  "34e28c23b14c": "assets/img/34e28c23b14c.webp",
+  "f21eac12325d": "assets/img/f21eac12325d.webp",
+  "bf62f5ce647c": "assets/img/bf62f5ce647c.webp",
+  "cdfa6f3b996c": "assets/img/cdfa6f3b996c.webp"
+ }
+}
