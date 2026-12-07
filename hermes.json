@@ -5,182 +5,184 @@
   "brand": {
    "name": "Sissy HairStyle",
    "tagline": "Fa la magia tutto quel che vuoi tu",
-   "sector_en": "hair salon and hairstyling studio",
-   "mission": "Un salone su appuntamento ad Arzergrande dove colore, tagli ed extension vengono costruiti su misura, con cura e ascolto. Ogni capello racconta chi sei, e noi lo trasformiamo in qualcosa che ti fa sentire bene.",
+   "sector_en": "hair salon, hairstyling and colour studio",
+   "mission": "Un salone su appuntamento ad Arzergrande dove colore, taglio ed extension vengono costruiti su misura per ogni cliente, con cura e attenzione ai dettagli. Ogni trasformazione parte dall'ascolto di ciò che desideri davvero.",
    "keywords": [
-    "raffinata",
-    "accogliente",
-    "personale",
-    "creativa",
-    "curata"
+    "sartoriale",
+    "morbido",
+    "luminoso",
+    "intimo",
+    "raffinato"
    ],
    "palette": {
     "bg": "#f4efe7",
-    "fg": "#2a2521",
+    "fg": "#1f1d1a",
     "accent": "#7d6b56",
-    "muted": "#6f665b",
+    "muted": "#6f675c",
     "surface": "#e9e1d4"
    },
    "font_display": "Cormorant Garamond",
    "font_body": "Work Sans",
-   "art_direction": "warm natural light through linen curtains, soft beige and taupe tones, shallow depth of field, fine film grain, muted earthy palette with sand and walnut accents"
+   "art_direction": "warm editorial salon light, soft window daylight, warm beige and taupe tones, fine film grain, shallow depth of field, muted botanical greens"
   },
   "seo": {
-   "description": "Sissy HairStyle ad Arzergrande: colore, tagli ed extension su appuntamento. Un salone personale dove ogni acconciatura è costruita su misura per te."
+   "description": "Sissy HairStyle ad Arzergrande: taglio, colore ed extension su misura, su appuntamento. Prenota il tuo trattamento con cura e attenzione."
   },
   "nav_cta": {
-   "label": "Prenota ora",
+   "label": "Prenota",
    "href": "#contatti"
   },
   "contact": {
    "email": "",
    "phone": "351 848 0133",
-   "address": "Via Roma 52, Arzergrande (PD), 35020",
+   "address": "Via Roma 52, Arzergrande (PD)",
    "hours": "Su appuntamento"
   },
   "sections": [
    {
-    "type": "hero_image",
     "role": "attenzione",
-    "eyebrow": "Arzergrande · Su appuntamento",
-    "title": "Il tuo colore, *costruito* su misura",
-    "subtitle": "Colore, tagli ed extension in un salone personale dove ogni dettaglio è pensato per te.",
+    "type": "hero_image",
+    "eyebrow": "Arzergrande",
+    "title": "La tua *trasformazione* comincia qui",
+    "subtitle": "Taglio, colore ed extension costruiti su misura per te, in un salone su appuntamento.",
     "cta": {
-     "label": "Prenota ora",
+     "label": "Prenota un appuntamento",
      "href": "#contatti"
     },
     "image": "client:2"
    },
    {
-    "type": "text_reveal",
     "role": "problema",
-    "kicker": "Il desiderio",
-    "text": "Vorresti un colore che ti stia davvero, una piega che duri, un taglio che ti rappresenti. Ma troppo spesso ti ritrovi con un risultato che non ti somiglia. Qui si parte dall'ascolto: prima capiamo chi sei, poi cosa vuoi, poi lo costruiamo insieme."
+    "type": "text_reveal",
+    "kicker": "Il tuo desiderio",
+    "text": "Desideri capelli che ti somiglino davvero, senza compromessi e senza fretta. Hai bisogno di qualcuno che ascolti prima di tagliare, che capisca il colore giusto per il tuo viso e che ti spieghi ogni passaggio. Un momento tutto tuo, dove il risultato non è mai standard ma sempre pensato per te."
    },
    {
-    "type": "stacked_cards",
     "role": "soluzione",
+    "type": "stacked_cards",
     "kicker": "Come lavoriamo",
-    "title": "Dalla prima idea al risultato",
+    "title": "Dall'ascolto al risultato",
     "items": [
      {
       "tag": "01",
       "title": "Ascolto",
-      "text": "Parliamo di te, del tuo stile di vita e di ciò che desideri. Nessuna fretta, nessuna proposta standard.",
+      "text": "Parliamo di come vivi i tuoi capelli, di ciò che ami e di ciò che vorresti cambiare.",
       "image": "client:3"
      },
      {
       "tag": "02",
       "title": "Progetto",
-      "text": "Scegliamo insieme tono, lunghezza e tecnica: colore, taglio o extension, calibrati sul tuo viso e sulla tua routine.",
+      "text": "Scegliamo insieme taglio, colore e lunghezza, valutando tono, struttura e abitudini.",
       "image": "client:4"
      },
      {
       "tag": "03",
-      "title": "Trasformazione",
-      "text": "Lavoriamo con calma e precisione, spiegandoti ogni passaggio, così il risultato ti resta anche a casa."
+      "title": "Realizzazione",
+      "text": "Lavoriamo con calma e precisione, spiegandoti ogni passaggio mentre il risultato prende forma."
      }
     ]
    },
    {
-    "type": "offer",
+    "role": "extra",
+    "extra_why": "Il menu dei servizi (taglio, colore, extension) è ciò che il cliente sceglie prima di prenotare.",
+    "type": "services",
+    "kicker": "I servizi",
+    "title": "Cosa possiamo fare per te",
+    "items": [
+     {
+      "title": "Taglio",
+      "text": "Tagli su misura, pensati per la forma del viso e la routine quotidiana.",
+      "image": "client:3"
+     },
+     {
+      "title": "Colore",
+      "text": "Colorazioni e schiariture personalizzate, dal tono naturale a quello più deciso.",
+      "image": "client:4"
+     },
+     {
+      "title": "Extension",
+      "text": "Extension applicate con cura, per volume e lunghezza che sembrano naturali.",
+      "image": "client:2"
+     }
+    ]
+   },
+   {
     "role": "offerta",
-    "kicker": "Cosa ottieni",
-    "title": "Un appuntamento tutto tuo",
-    "text": "Ogni servizio nasce da una consulenza iniziale e si svolge su appuntamento, senza sala d'attesa affollata.",
+    "type": "offer",
+    "kicker": "Il tuo primo appuntamento",
+    "title": "Una consulenza personalizzata",
+    "text": "Ogni trasformazione inizia con una consulenza su appuntamento, per capire insieme cosa funziona davvero per te.",
     "points": [
-     "Consulenza personalizzata sul colore e sul taglio",
-     "Colorazione e schiariture su misura",
-     "Extension e lavorazioni speciali",
-     "Piega e rifinitura finale con consigli per la cura quotidiana"
+     "Analisi di struttura, tono e stato dei capelli",
+     "Proposta di taglio e colore su misura",
+     "Preventivo chiaro prima di iniziare",
+     "Consigli per la cura a casa"
     ],
     "price": "su preventivo",
-    "note": "I prezzi variano in base al servizio e alla lunghezza dei capelli: contattaci per una valutazione.",
+    "note": "Il costo varia in base al servizio scelto e alla lunghezza dei capelli.",
     "cta": {
-     "label": "Richiedi un preventivo",
+     "label": "Richiedi la consulenza",
      "href": "#contatti"
     }
    },
    {
-    "type": "marquee",
-    "role": "extra",
-    "extra_why": "Sintesi dei servizi principali del salone",
-    "items": [
-     "Colore",
-     "Tagli",
-     "Extension",
-     "Schiariture",
-     "Piega",
-     "Su appuntamento"
-    ]
-   },
-   {
-    "type": "split",
     "role": "usp",
-    "kicker": "Perché qui",
-    "title": "Un salone *personale*, non una catena",
-    "text": "Lavori con una sola persona dall'inizio alla fine: nessun passaggio di mano, nessun risultato lasciato al caso. Lo spazio è raccolto e curato, pensato per farti sentire a tuo agio.",
+    "type": "split",
+    "kicker": "Perché noi",
+    "title": "Ogni cliente, un progetto",
+    "text": "Non lavoriamo in serie. Ogni appuntamento è riservato a te, con tempi pensati per fare le cose bene.",
     "bullets": [
-     "Appuntamenti su misura, senza attese",
-     "Un solo referente dal primo colloquio al risultato",
-     "Attenzione alla salute e alla struttura del capello"
+     "Solo su appuntamento, senza attese",
+     "Consulenza prima di ogni trattamento",
+     "Tecniche per colore ed extension sempre aggiornate"
     ],
     "image": "client:2",
-    "reverse": true
+    "reverse": false
    },
    {
-    "type": "stats",
-    "role": "usp",
-    "kicker": "Il servizio",
-    "title": "Costruito su misura, ogni volta",
-    "items": [
-     {
-      "value": "100",
-      "prefix": "",
-      "suffix": "%",
-      "label": "Su appuntamento"
-     },
-     {
-      "value": "1",
-      "prefix": "",
-      "suffix": "",
-      "label": "Referente dall'inizio alla fine"
-     }
-    ]
+    "role": "prova",
+    "type": "statement",
+    "kicker": "La nostra promessa",
+    "lines": [
+     "Nessun taglio uguale",
+     "a un altro.",
+     "Ogni volta, di nuovo su misura."
+    ],
+    "number": "01"
    },
    {
-    "type": "faq",
-    "role": "faq",
-    "kicker": "Domande frequenti",
-    "title": "Prima di prenotare",
-    "items": [
-     {
-      "q": "Devo prenotare?",
-      "a": "Sì, lavoriamo esclusivamente su appuntamento per dedicarti il tempo che merita. Puoi chiamarci o scriverci per fissare un orario."
-     },
-     {
-      "q": "Quanto costa un servizio?",
-      "a": "Il prezzo dipende dal servizio e dalla lunghezza dei capelli. Ti diamo un preventivo chiaro dopo la consulenza iniziale."
-     },
-     {
-      "q": "Fate anche le extension?",
-      "a": "Sì, consigliamo e applichiamo extension scegliendo la soluzione più adatta al tuo capello e al tuo stile."
-     },
-     {
-      "q": "Come posso prenotare?",
-      "a": "Telefona al 351 848 0133 oppure contattaci dal modulo in fondo alla pagina."
-     }
-    ]
-   },
-   {
-    "type": "cta",
     "role": "cta",
-    "title": "Fai la magia con noi",
-    "text": "Prenota il tuo appuntamento e scopri un colore o un taglio costruito per te.",
+    "type": "cta",
+    "title": "Prenota il tuo momento",
+    "text": "Chiamaci o scrivici per fissare il tuo appuntamento e iniziare la tua trasformazione.",
     "cta": {
      "label": "Prenota ora",
      "href": "#contatti"
     }
+   },
+   {
+    "role": "faq",
+    "type": "faq",
+    "kicker": "Domande frequenti",
+    "title": "Tutto quello che vuoi sapere",
+    "items": [
+     {
+      "q": "Serve prenotare?",
+      "a": "Sì, lavoriamo esclusivamente su appuntamento per dedicarti tutta l'attenzione necessaria."
+     },
+     {
+      "q": "Quanto dura un appuntamento?",
+      "a": "Dipende dal servizio: un taglio richiede meno tempo di un colore o di un'applicazione di extension. Te lo indichiamo al momento della prenotazione."
+     },
+     {
+      "q": "Quanto costa?",
+      "a": "Ogni servizio è preventivato in base a lunghezza e lavoro richiesto. Ti diamo un preventivo chiaro prima di iniziare."
+     },
+     {
+      "q": "Come mi prenoto?",
+      "a": "Puoi chiamare o scrivere al numero indicato nel sito, o contattarci sui social."
+     }
+    ]
    }
   ],
   "experience": {
@@ -193,12 +195,13 @@
    "index": false
   },
   "todo": [
-   "Confermare il numero di telefono 351 848 0133 (fonte: profilo Facebook/Google; nei risultati compare anche un numero 06 7808373 riferito a un altro salone)",
-   "Confermare l'indirizzo Via Roma 52, Arzergrande (PD) e gli orari di apertura reali",
+   "Confermare il numero di telefono (dalle fonti risulta 3518480133, da verificare il formato corretto)",
    "Fornire un indirizzo email di contatto",
-   "Fornire i listini o i prezzi indicativi dei servizi se il cliente vuole mostrarli",
-   "Raccogliere recensioni reali di clienti (Google ne mostra 3) da inserire nella sezione prova",
-   "Confermare la lista esatta dei servizi offerti (colore, tagli, extension, schiariture) e se ci sono altre lavorazioni"
+   "Confermare i prezzi o mantenere la formula 'su preventivo'",
+   "Elenco preciso dei servizi offerti (taglio uomo/donna, colorazioni, tipi di extension)",
+   "Orari di apertura e giorni su appuntamento",
+   "Eventuali recensioni reali dei clienti da inserire nella sezione prova",
+   "Verificare il nome del salone: nelle fonti compaiono anche 'Sissy Hair Style' e 'Sissy Pianta'"
   ]
  },
  "logo": {
@@ -214,6 +217,9 @@
   "34e28c23b14c": "assets/img/34e28c23b14c.webp",
   "f21eac12325d": "assets/img/f21eac12325d.webp",
   "bf62f5ce647c": "assets/img/bf62f5ce647c.webp",
+  "979db7a225dc": "assets/img/979db7a225dc.webp",
+  "731d2e618be6": "assets/img/731d2e618be6.webp",
+  "5659a7f774e8": "assets/img/5659a7f774e8.webp",
   "cdfa6f3b996c": "assets/img/cdfa6f3b996c.webp"
  }
 }
